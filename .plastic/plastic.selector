@@ -1,0 +1,4 @@
+repository "MetiMur 2025-12-02_23-39-18/MetiMur@6872085478644@cloud"
+  path "/"
+    br "/main"
+    co "/main"
